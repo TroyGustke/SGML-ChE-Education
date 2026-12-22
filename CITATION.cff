@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the article."
+title: "Data science case studies for chemical engineering courses"
+type: software
+authors:
+  - family-names: Gustke
+    given-names: Troy
+  - family-names: Liu
+    given-names: "Y. A."
+license: MIT
+repository-code: "https://github.com/TroyGustke/SGML-ChE-Education"
